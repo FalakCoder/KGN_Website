@@ -107,7 +107,7 @@ a {
     display: flex;
     align-items: center;
 
-    background-image: url("./images/home-sofa.jpeg");
+    background-image: url("home-sofa.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
